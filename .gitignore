@@ -1,0 +1,19 @@
+# Ignore everything by default. This is a game install, so keep Git focused.
+*
+
+# Track repository controls and Codex setup.
+!/.gitignore
+!/AGENTS.md
+!/skills/
+!/skills/**
+
+# Track mod work.
+!/mods/
+!/mods/**
+
+# Keep vanilla Starsector core files local-only for public GitHub.
+starsector-core/
+
+# Runtime/generated noise inside tracked roots.
+**/__pycache__/
+**/*.pyc

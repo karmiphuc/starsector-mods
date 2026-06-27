@@ -1,0 +1,4 @@
+interface:
+  display_name: "Starsector Mod Auditor"
+  short_description: "Audit Starsector mod data references"
+  default_prompt: "Use $starsector-mod-auditor to audit this Starsector mod folder against vanilla data and obvious reference mistakes."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Starsector Core Explorer"
+  short_description: "Explore vanilla Starsector core files"
+  default_prompt: "Use $starsector-core-explorer to locate the vanilla files and API entries relevant to this Starsector modding task."
